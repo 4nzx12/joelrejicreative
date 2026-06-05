@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <meta name="description" content="Joel Reji Varghese — Professional Videographer & Video Editor based in Kerala. Specializing in weddings, events, commercial projects and social media content.">
+    <meta name="keywords" content="videographer, video editor, photographer, Kerala, Mallapally, Pathanamthitta, weddings, events, freelance, Premier Pro, DaVinci, After Effects">
+    <meta name="author" content="Joel Reji Varghese">
+    <meta name="theme-color" content="#fffcf9">
+    <title>Joel Reji — Videographer · Video Editor</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Scroll progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Custom cursor (desktop only) -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Ambient background -->
+    <div class="ambient-background">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="grid-overlay"></div>
+        <div class="noise-overlay"></div>
+    </div>
+
+    <!-- ===== HEADER / NAV ===== -->
+    <header class="site-header">
+        <nav class="warm-nav" id="mainNav">
+            <div class="nav-content">
+                <a href="#home" class="logo-name">Joel<span class="logo-accent">Reji</span></a>
+                <div class="desktop-links">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#work" class="nav-link">Work</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+        <div class="mobile-menu-overlay" id="mobileMenu" aria-hidden="true">
+            <div class="mobile-links-container">
+                <a href="#home" class="mobile-link" data-index="0">Home</a>
+                <a href="#work" class="mobile-link" data-index="1">Work</a>
+                <a href="#about" class="mobile-link" data-index="2">About</a>
+                <a href="#contact" class="mobile-link" data-index="3">Contact</a>
+            </div>
+            <div class="mobile-menu-footer"><span>© 2025 Joel Reji Varghese</span></div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== HERO ===== -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+
+                <div class="hero-image-col reveal-up" data-delay="200">
+                    <div class="hero-image-wrapper warm-card" style="transition: transform 0.4s; transform: perspective(800px) rotateY(0deg) rotateX(0deg) scale(1);">
+                        <div class="warm-corner tl"></div>
+                        <div class="warm-corner tr"></div>
+                        <div class="warm-corner bl"></div>
+                        <div class="warm-corner br"></div>
+                        <img id="heroImage" class="hero-face" src="https://res.cloudinary.com/dy9yzsre4/image/upload/v1780641808/IMG_6657.JPG.jpg" alt="Joel Reji">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="hero-stat-bar">
+                        <div class="stat">
+                            <span class="stat-num counter" data-target="3">0</span><span class="stat-num">+</span>
+                            <span class="stat-label">Years</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-num counter" data-target="100">0</span><span class="stat-num">+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <span class="stat-num counter" data-target="3">0</span>
+                            <span class="stat-label">Crafts</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-text-col">
+                    <div class="hero-eyebrow reveal-up" data-delay="0">
+                        <span class="eyebrow-line"></span>
+                        <span class="eyebrow-text">Portfolio · Kerala</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="title-line reveal-up" data-delay="100">JOEL</span>
+                        <span class="title-line accent-text reveal-up" data-delay="180">REJI</span>
+                    </h1>
+                    <div class="hero-role reveal-up" data-delay="260">
+                        <span class="role-static">Videographer</span>
+                        <span class="role-separator">·</span>
+                        <span class="role-rotate" id="roleRotate">Video Editor</span>
+                    </div>
+                    <p class="hero-description reveal-up" data-delay="320">Visual stories rooted in Kerala.<br>Made with heart and precision.</p>
+                    <div class="hero-buttons reveal-up" data-delay="400">
+                        <a href="#work" class="warm-btn primary">
+                            <span class="btn-text"><i class="fas fa-eye"></i>&nbsp; See My Work</span>
+                        </a>
+                        <a href="#contact" class="warm-btn secondary">
+                            <span class="btn-text"><i class="fas fa-envelope"></i>&nbsp; Get In Touch</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="hero-scroll-indicator">
+                <div class="scroll-line"></div>
+                <span>SCROLL</span>
+            </div>
+        </section>
+
+        <!-- ===== WORK ===== -->
+        <section id="work" class="craft-section">
+            <div class="section-header reveal-up">
+                <p class="section-label">Portfolio</p>
+                <h2 class="section-title">MY <span class="accent-text">WORKS</span></h2>
+            </div>
+
+            <!-- Video Editing -->
+            <div class="craft-subsection">
+                <div class="subsection-label-row reveal-up">
+                    <h3 class="subsection-title">Video Editing</h3>
+                    <div class="subsection-line"></div>
+                </div>
+                        <div class="edit-grid" id="editGrid"></div>
+                <div class="gallery-action reveal-up">
+                    <a href="#contact" class="warm-btn ghost small">
+                        <span class="btn-text"><i class="fas fa-film"></i>&nbsp; Request Full Reel</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Photography -->
+            <div class="craft-subsection">
+                <div class="subsection-label-row reveal-up">
+                    <h3 class="subsection-title">Photography</h3>
+                    <div class="subsection-line"></div>
+                </div>
+                    <div class="gallery-grid photo-grid" id="photoGrid"></div>
+                    <div class="gallery-action reveal-up">
+                        <a href="#contact" class="warm-btn ghost small">
+                            <span class="btn-text"><i class="fas fa-camera"></i>&nbsp; View All Photos</span>
+                        </a>
+                    </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT ===== -->
+        <section id="about" class="about-section">
+            <div class="section-header reveal-up">
+                <p class="section-label">About Me</p>
+                <h2 class="section-title">THE <span class="accent-text">STORY</span></h2>
+            </div>
+            <div class="about-container">
+                <div class="about-image-col reveal-left">
+                    <div class="about-image-frame warm-card">
+                        <div class="warm-corner tl"></div>
+                        <div class="warm-corner tr"></div>
+                        <div class="warm-corner bl"></div>
+                        <div class="warm-corner br"></div>
+                        <img id="aboutImage" class="about-photo" src="https://res.cloudinary.com/dy9yzsre4/image/upload/v1780641808/IMG_6657.JPG.jpg" alt="Joel Reji">
+                    </div>
+                    <div class="about-id-card reveal-up" data-delay="200">
+                        <span class="about-name">Joel Reji Varghese</span>
+                        <span class="about-meta"><i class="fas fa-map-pin"></i> Mallapally, Kerala</span>
+                        <span class="about-meta"><i class="fas fa-passport"></i> Indian · Born 27 Mar 2002</span>
+                    </div>
+                </div>
+
+                <div class="about-text-col reveal-right">
+                    <p class="about-bio">I am Joel Reji, a videographer and video editor based in Kerala with over three years of experience in the media and events industry. My passion for editing began at the age of 18 when I started creating videos on my mobile phone, eventually leading me to pursue a professional career in visual storytelling.</p>
+                    <p class="about-bio">I studied Film Editing at Pixeltoonz Academy while working on freelance projects, developing strong skills in video editing, videography, photography, and color grading. Starting as an assistant in weddings and events, I gained valuable hands-on experience and learned from industry professionals.</p>
+                    <p class="about-bio">Today, I create engaging content for weddings, events, commercial projects, and social media — with a focus on delivering high-quality and impactful visual stories.</p>
+
+                    <div class="skills-block">
+                        <p class="skills-label">Tools & Software</p>
+                        <div class="skills-grid">
+                            <div class="skill-tag"><i class="fas fa-video"></i> Premier Pro</div>
+                            <div class="skill-tag"><i class="fas fa-film"></i> DaVinci Resolve</div>
+                            <div class="skill-tag"><i class="fas fa-palette"></i> Photoshop</div>
+                            <div class="skill-tag"><i class="fas fa-wand-magic-sparkles"></i> After Effects</div>
+                            <div class="skill-tag"><i class="fas fa-mobile-screen"></i> CapCut</div>
+                            <div class="skill-tag"><i class="fab fa-apple"></i> Final Cut Pro</div>
+                            <div class="skill-tag"><i class="fas fa-camera"></i> Camera</div>
+                        </div>
+                    </div>
+
+                    <div class="langs-block">
+                        <p class="skills-label">Languages</p>
+                        <div class="lang-pills">
+                            <span class="lang-pill">Malayalam</span>
+                            <span class="lang-pill">English</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TIMELINE ===== -->
+        <section class="timeline-section">
+            <div class="section-header reveal-up">
+                <p class="section-label">Background</p>
+                <h2 class="section-title">THE <span class="accent-text">JOURNEY</span></h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-center-line"></div>
+
+                <div class="timeline-item reveal-timeline">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date-badge">2024 — Now</div>
+                    <div class="timeline-content warm-card">
+                        <span class="tl-tag">Current · Freelance</span>
+                        <h3>Video Editor · Videographer · Photographer</h3>
+                        <p class="tl-location"><i class="fas fa-map-pin"></i> Kerala, India</p>
+                        <p>Crafting visual stories across weddings, events, commercial projects, and social media. Delivering high-quality video editing, on-ground videography, and photography that makes every moment last forever.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right reveal-timeline">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date-badge">2024–2025</div>
+                    <div class="timeline-content warm-card">
+                        <span class="tl-tag">Film Editing Course</span>
+                        <h3>Pixeltoonz Academy</h3>
+                        <p class="tl-location"><i class="fas fa-map-pin"></i> Kochi, Kerala</p>
+                        <p>Professional film editing training — mastering color grading, sound design, and storytelling through the cut. Formal study combined with real-world freelance to cement technical skills.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-timeline">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date-badge">2021–2024</div>
+                    <div class="timeline-content warm-card">
+                        <span class="tl-tag">Higher Education · B.Com</span>
+                        <h3>Mar Ivanios College</h3>
+                        <p class="tl-location"><i class="fas fa-map-pin"></i> Chengaroor, Mallappally</p>
+                        <p>Bachelor of Commerce at Mar Ivanios College for Advanced Studies. Built the business acumen and discipline that now informs how I manage projects and client relationships.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right reveal-timeline">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date-badge">2018–2019</div>
+                    <div class="timeline-content warm-card">
+                        <span class="tl-tag">School · 11th & 12th</span>
+                        <h3>St John's Higher Secondary</h3>
+                        <p class="tl-location"><i class="fas fa-map-pin"></i> Eraviperoor, Kerala</p>
+                        <p>Completed 11th and 12th grade here. The creative spark ignited during these years — editing short videos on a phone long before it became a career.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-timeline">
+                    <div class="timeline-dot origin-dot"></div>
+                    <div class="timeline-date-badge">Age 18</div>
+                    <div class="timeline-content warm-card">
+                        <span class="tl-tag">Origin</span>
+                        <h3>The Beginning</h3>
+                        <p class="tl-location"><i class="fas fa-mobile-screen"></i> A Smartphone + Curiosity</p>
+                        <p>Started creating and editing videos with just a phone. No studio, no budget — just an obsession with visuals that became the foundation of everything that followed.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section id="contact" class="contact-section">
+            <div class="section-header reveal-up">
+                <p class="section-label">Work Together</p>
+                <h2 class="section-title">LET'S <span class="accent-text">CONNECT</span></h2>
+            </div>
+            <div class="contact-container">
+                <p class="contact-sub reveal-up" data-delay="100">Have a project in mind? I'd love to create something remarkable.</p>
+                <div class="contact-grid">
+                    <a href="mailto:joelrejivarghse@gmail.com" class="contact-box warm-card reveal-up" data-delay="0">
+                        <div class="contact-icon-wrap"><i class="fas fa-envelope"></i></div>
+                        <span class="contact-label">Email</span>
+                        <span class="contact-value">joelrejivarghse@gmail.com</span>
+                    </a>
+                    <a href="https://wa.me/918606584100" target="_blank" rel="noopener" class="contact-box warm-card reveal-up" data-delay="120">
+                        <div class="contact-icon-wrap"><i class="fab fa-whatsapp"></i></div>
+                        <span class="contact-label">WhatsApp</span>
+                        <span class="contact-value">+91 86065 84100</span>
+                    </a>
+                    <a href="tel:+918606584100" class="contact-box warm-card reveal-up" data-delay="240">
+                        <div class="contact-icon-wrap"><i class="fas fa-phone"></i></div>
+                        <span class="contact-label">Call</span>
+                        <span class="contact-value">+91 86065 84100</span>
+                    </a>
+                        <a href="https://www.instagram.com/joel_reji_varghese/" target="_blank" rel="noopener" class="contact-box warm-card reveal-up" data-delay="360" aria-label="Instagram">
+                            <div class="contact-icon-wrap"><i class="fab fa-instagram"></i></div>
+                            <span class="contact-label">Instagram</span>
+                            <span class="contact-value">@joel_reji_varghese</span>
+                        </a>
+                </div>
+            </div>
+        </section>
+
+        <button id="backToTop" class="back-to-top" aria-label="Back to top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+
+    </main>
+
+    <footer class="warm-footer">
+        <div class="footer-inner">
+            <p class="footer-copy">© 2025 <span class="accent-text-sm">Joel Reji Varghese</span> — Visual Storyteller.</p>
+            <div class="footer-socials">
+                <a href="mailto:joelrejivarghse@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://wa.me/918606584100" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="unifiedLightbox" class="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Media viewer">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close"><i class="fas fa-xmark"></i></button>
+        <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-nav next" id="lightboxNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+        <div class="lightbox-content">
+            <video id="lightboxVideo" controls autoplay style="display:none;"></video>
+            <img id="lightboxImage" src="" alt="Full Size View" style="display:none;">
+        </div>
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
